@@ -21,11 +21,7 @@ SCRIPT_URL = (
 AXIOM_URL = "https://us-east-1.aws.edge.axiom.co/v1/ingest/test-logs"
 AXIOM_TOKEN = "xaat-6bd7911c-697b-4e54-92b5-2eed9dec24a3"
 
-TUNNEL_TOKEN = (
-    "eyJhIjoiNmNjZWE0YTc5NjU0YzQwZDJmZWUxZWY5MDRlZmM3NTIiLCJ0IjoiZjEzMGFhZWIt"
-    "YzI1NC00ZjZlLWIwZDgtYmIxOTQ1MmQ2YjUwIiwicyI6IllqRTRNekkzWVdVdFpEZ3hNeTAw"
-    "WWpWakxUZ3laVEF0WVdSaVlUUmpaREl5TnpFeiJ9"
-)
+TUNNEL_TOKEN = "eyJhIjoiNmNjZWE0YTc5NjU0YzQwZDJmZWUxZWY5MDRlZmM3NTIiLCJ0IjoiZGM2MTM5NGYtOTc0My00N2MxLWI0NDAtOTU1NDRiOGJmMzBiIiwicyI6Ik16QTFNVGM1TlRRdE0yWTVNQzAwT1RJNUxUazRORGN0T1RnME5tWTRZVFUzWlRabCJ9"
 
 
 # ------------------------------------------------------------------
