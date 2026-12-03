@@ -1,0 +1,14 @@
+﻿id,name,email,amount,created_at,status,notes
+1,Alice,alice@example.com,100.50,2026-01-15,Active,Normal row
+2,Bob,bob@example.com,250.00,2026-01-20,Active,Another normal row
+1,Alice,alice@example.com,100.50,2026-01-15,Active,Normal row
+3,CafÃ©,bob@example.com,"$1,250.00",03/25/2026,active,Has mojibake & currency
+4,Charlie,charlie@example.com,'0099,2026-02-30, ACTIVE ,Invalid date & whitespace
+5,Diana,N/A,forty,15-Feb-2026,Active,Hello​World
+6,Eve,NULL,,2026-03-01,Inactive,"Line 1
+Line 2"
+
+id,name,email,amount,created_at,status,notes
+7;Frank;frank@example.com;300;2026-03-05;Active;Wrong delimiter
+8,Grace,grace@example.com,400
+9,Heidi,heidi@example.com,500,2026-03-10,Active,Extra,Column
